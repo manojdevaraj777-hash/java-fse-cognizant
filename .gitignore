@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Java Class files
+*.class
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+.project
